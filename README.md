@@ -34,7 +34,7 @@
 <summary>$\color{#2CBFB8}{\textsf{ㅤㅤO\color{#005bf0}OM\color{#090052}F\color{#000000}Sㅤㅤ}}$</summary>
  <a href="https://github.com/Servwant">Beloved</a>ㅤㅤ<a href="https://github.com/thefleshcurtains">Our bro</a>ㅤㅤ
 <br>
-    <a href="https://github.com/yaoiautism">Morv</a>ㅤㅤ<a href="https://github.com/argshenic">Slater</a>ㅤㅤ<a href="https://github.com/ChangeTheFormality">Opera</a>
+    <a href="https://github.com/yaoiautism">Morv</a>ㅤㅤ<a href="https://github.com/argshenic">Slater</a>ㅤㅤ<a href="https://github.com/Unhealthy-Obsession">Opera</a>
 <br>
 <a href="https://github.com/minecraftmaxxing">Nine</a>ㅤㅤ<a href="https://github.com/gambling-addict">Ryker</a>ㅤㅤ<a href="https://github.com/Clownfoe">Clownfoe</a>
     <br>
