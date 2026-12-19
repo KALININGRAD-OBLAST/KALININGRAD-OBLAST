@@ -46,7 +46,7 @@
   <br>
   <a href="https://github.com/Kiwi-apocalypse">Kiwi</a>
 <br>
-+ others oomfs
++ others oomfies
   </details>
 </td>
 </table>
