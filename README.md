@@ -42,9 +42,7 @@
   <br>
   <a href="https://github.com/hanpilled">Cozy</a>ㅤㅤ<a href="https://github.com/yubelsrevenge">Jaden</a>ㅤㅤ<a href="https://github.com/MichealKAISER-danny">Danny</a>
   <br>
-  <a href="https://github.com/yunahcheetahpaws">Connie</a>ㅤㅤ<a href="https://github.com/Remmymy">Remmy</a>ㅤㅤ<a href="https://github.com/Aoyagixtoya">Kyel</a>
-  <br>
-  <a href="https://github.com/Kiwi-apocalypse">Kiwi</a>
+<a href="https://github.com/Aoyagixtoya">Kyel</a>ㅤㅤ<a href="https://github.com/Kiwi-apocalypse">Kiwi</a>ㅤㅤLuna
 <br>
 + others oomfies
   </details>
