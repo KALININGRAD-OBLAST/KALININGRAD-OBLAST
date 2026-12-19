@@ -36,38 +36,15 @@
 <br>
     <a href="https://github.com/yaoiautism">Morv</a>ㅤㅤ<a href="https://github.com/argshenic">Slater</a>ㅤㅤ<a href="https://github.com/ChangeTheFormality">Opera</a>
 <br>
-<a href="https://github.com/Goopsterstroodle">Goop</a>ㅤㅤ<a href="https://github.com/lordfudanshi">Light</a>ㅤㅤ<a href="https://github.com/minecraftmaxxing">Nine</a>
+<a href="https://github.com/minecraftmaxxing">Nine</a>ㅤㅤ<a href="https://github.com/gambling-addict">Ryker</a>ㅤㅤ<a href="https://github.com/Clownfoe">Clownfoe</a>
     <br>
-<a href="https://github.com/gambling-addict">Ryker</a>ㅤㅤ<a href="https://github.com/Clownfoe">Clownfoe</a>ㅤㅤ<a href="https://github.com/kewlkewlkewl">Kewl</a>
-    <br>
-<a href="https://github.com/raspberry-sprout">Sober</a>ㅤㅤ<a href="https://github.com/2emorse">Dean</a>ㅤㅤ<a href="https://github.com/futamono">Mutt</a>
-    <br>
-<a href="https://github.com/vatrinyasin">Rin</a>ㅤㅤ<a href="https://github.com/therealcastiel">Miles</a>ㅤㅤ<a href="https://github.com/avenueq">Aven</a>
-    <br>
-<a href="https://github.com/necromazeein">Mazee</a>ㅤㅤ<a href="https://github.com/DoveScribe">Loxia</a>ㅤㅤ<a href="https://github.com/nyankit">Nyan</a>
-    <br>
-<a href="https://github.com/FEAST-OR-FAMINE">Lynn</a>ㅤㅤ<a href="https://github.com/imahatred">Hatred</a>ㅤㅤ<a href="https://github.com/HelloWo3ld">Xiaoyu</a>
-    <br>
-<a href="https://github.com/obscne">Spencer</a>ㅤㅤ<a href="https://github.com/twerkfesting">Tiffany</a>ㅤㅤ<a href="https://github.com/lomedys">Lomedy</a>
-    <br><a href="https://github.com/phegmatic">Fleur</a>ㅤㅤ<a href="https://github.com/Subkit-kiss">Jiji</a>ㅤㅤ<a href="https://github.com/cchrisker">Murr</a>
-    <br>
-<a href="https://github.com/smokebomb">Ori</a>ㅤㅤ<a href="https://github.com/boosferholic">Miko</a>ㅤㅤ<a href="https://github.com/cxquette">Brad</a>
-    <br>
-<a href="https://github.com/SwAeJuDiN0li">Noli</a>ㅤㅤ<a href="https://github.com/Strawberrymilkshxke">Ren</a>ㅤㅤ<a href="https://github.com/R0TTENN">Seven</a>
-    <br>
-<a href="https://github.com/dengeumon">Jackie</a>ㅤㅤ<a href="https://github.com/hanpilled">Cozy</a>ㅤㅤ<a href="https://github.com/PERDlTION">Coy</a>
-    <br>
-<a href="https://github.com/yubelsrevenge">Jaden</a>ㅤㅤ<a href="https://github.com/eversleeping-town">Ada</a>ㅤㅤ<a href="https://github.com/HEARTS-GOLD">Ems</a>
-   <br>
-   <a href="https://github.com/ghostlygusher">Tyler</a>ㅤㅤ<a href="https://github.com/frostbittenkisses">Cobalt</a>ㅤㅤ<a href="https://github.com/Duchess-swn">Vivi</a>
+<a href="https://github.com/futamono">Mutt</a>ㅤㅤ<a href="https://github.com/vatrinyasin">Rin</a>ㅤㅤ<a href="https://github.com/FEAST-OR-FAMINE">Lynn</a>
   <br>
-<a href="https://github.com/datingdetergent">Emera</a>ㅤㅤ<a href="https://github.com/d0ombringer">Choco</a>ㅤㅤ<a href="https://github.com/Fufuyio1206">Fufu</a>
-   <br>
-<a href="https://github.com/MichealKAISER-danny">Danny</a>ㅤㅤ<a href="https://github.com/infernnus">Jordan</a>ㅤㅤ<a href="https://github.com/yunahcheetahpaws">Connie</a>
-       <br>
-<a href="https://github.com/princezammies">Jess</a>ㅤㅤ<a href="https://github.com/deepaffection">Shig</a>ㅤㅤ<a href="https://github.com/Remmymy">Remmy</a>
-       <br>
-<a href="https://github.com/Aoyagixtoya">Kyel</a>ㅤㅤ<a href="https://github.com/Kiwi-apocalypse">Kiwi</a>
+  <a href="https://github.com/hanpilled">Cozy</a>ㅤㅤ<a href="https://github.com/yubelsrevenge">Jaden</a>ㅤㅤ<a href="https://github.com/MichealKAISER-danny">Danny</a>
+  <br>
+  <a href="https://github.com/yunahcheetahpaws">Connie</a>ㅤㅤ<a href="https://github.com/Remmymy">Remmy</a>ㅤㅤ<a href="https://github.com/Aoyagixtoya">Kyel</a>
+  <br>
+  <a href="https://github.com/Kiwi-apocalypse">Kiwi</a>
 <br>
 + others oomfs
   </details>
