@@ -2,7 +2,6 @@
 <img title="tanzanite gemstone" width="85%" src="https://64.media.tumblr.com/5e1dc4d145a8a3a0678ea4facfdb61b9/4d5a10ab6e478947-71/s2048x3072/95228966c829ad3b4be40951a848559b79aa0f86.pnj">
 <br><br><br>
 <img width="45%" align="right" src="https://file.garden/alfntvWA1jk8WLOX/Untitled610_20261219002950.png">
-
 <div align="center">
  
 <sub>$\color{#2CBFB8}{\textsf{ㅤHow manyㅤ\color{#005bf0}people canㅤ\color{#090052}do itㅤ\color{#000000}like me?ㅤ}}$</sub>
@@ -12,10 +11,8 @@
 <br>
 <sub>$\color{#2CBFB8}{\textsf{ㅤElse thatㅤ\color{#005bf0}can make itㅤ\color{#090052}so hotㅤ\color{#000000}like me?ㅤ}}$</sub>
  
-</div>
-<br>ㅤㅤ<p align="center"><img width="7%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled607_20261218202559.png"></p>ㅤㅤㅤㅤ
-<img width="15%" align="right" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218213306.png">
-<br><br>
+</div>ㅤㅤ<p align="center"><img width="7%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled607_20261218202559.png"></p>ㅤㅤㅤㅤ
+<img width="15%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218213306.png">
   <a href="https://fluffle.cc/archiver"><img width="5%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218213139.png"></a>ㅤ<a href="https://kaliningrad-oblast.atabook.org"><img width="5%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218213104.png"></a>ㅤ<a href="https://pronouns.cc/@ARC"><img width="8%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218213032.png"></a>ㅤ<a href="https://r7.whiteboardfox.com/gallery/@KALININGRAD_OBLAST"><img width="12%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218212941.png"></a>
 <img align="right" width="7%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled607_20261218203741.png">
 <table align="center">
@@ -76,14 +73,15 @@
   </details>
 </td>
 </table>
+</table>
 </td>
 
-<p align="center">
-<table>
+
+<br><br><br><br>
+<p align="center"><a href="https://colormytree.me/2026/01JEVP80MDJ181S4H4TTJD5VQ2"><img width="15%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled609_20261218224542.png"></a></p>
+<table align="center">
        <tr></tr><td>
 <sub><a href="https://pluralkit.xyz/f/nnfsba">Current fronters</a></sub>
        </td>
 </table>
-</p>
-<br>
-<p align="center"><a href="https://colormytree.me/2026/01JEVP80MDJ181S4H4TTJD5VQ2"><img width="15%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled609_20261218224542.png"></a><br>poke der kaiser to deco tree</p>
+</div>
