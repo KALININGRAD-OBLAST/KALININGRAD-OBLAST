@@ -81,7 +81,7 @@
 <p align="center">
 <table>
        <tr></tr><td>
-<p align="right"><sub><a href="https://pluralkit.xyz/f/nnfsba">Current fronters</a></sub></p>
+<sub><a href="https://pluralkit.xyz/f/nnfsba">Current fronters</a></sub>
        </td>
 </table>
 </p>
