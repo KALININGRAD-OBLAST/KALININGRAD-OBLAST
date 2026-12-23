@@ -36,7 +36,7 @@
 <br>
     <a href="https://github.com/yaoiautism">Morv</a>ㅤㅤ<a href="https://github.com/argshenic">Slater</a>ㅤㅤ<a href="https://github.com/Unhealthy-Obsession">Opera</a>
 <br>
-<a href="https://github.com/minecraftmaxxing">Nine</a>ㅤㅤ<a href="https://github.com/gambling-addict">Ryker</a>ㅤㅤ<a href="https://github.com/Clownfoe">Clownfoe</a>
+<a href="https://github.com/minecraftmaxxing">Nine</a>ㅤㅤ<a href="https://github.com/gambling-addict">Ryker</a>ㅤㅤ<a href="https://github.com/heartfaII">Grian</a>
     <br>
 <a href="https://github.com/futamono">Mutt</a>ㅤㅤ<a href="https://github.com/vatrinyasin">Rin</a>ㅤㅤ<a href="https://github.com/FEAST-OR-FAMINE">Lynn</a>
   <br>
