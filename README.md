@@ -53,7 +53,7 @@
 
 
 <br><br><br><br>
-<p align="center"><a href="https://colormytree.me/2026/01JEVP80MDJ181S4H4TTJD5VQ2"><img width="15%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled609_20261218224542.png"></a></p>
+<p align="center"><img width="15%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled609_20261218224542.png"></p>
 <table align="center">
        <tr></tr><td>
 <sub><a href="https://pluralkit.xyz/f/nnfsba">Current fronters</a></sub>
