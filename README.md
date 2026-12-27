@@ -34,15 +34,15 @@
 <summary>$\color{#2CBFB8}{\textsf{ㅤㅤO\color{#005bf0}OM\color{#090052}F\color{#000000}Sㅤㅤ}}$</summary>
  <a href="https://github.com/Servwant">Beloved</a>ㅤㅤ<a href="https://github.com/thefleshcurtains">Our bro</a>ㅤㅤ
 <br>
-    <a href="https://github.com/yaoiautism">Morv</a>ㅤㅤ<a href="https://github.com/argshenic">Slater</a>ㅤㅤ<a href="https://github.com/Unhealthy-Obsession">Opera</a>
+    <a href="https://github.com/yaoiautism">Morv</a>ㅤㅤ<a href="https://github.com/argshenic">Slater</a>ㅤㅤ<a href="https://github.com/heartfaII">Grian</a>
 <br>
-<a href="https://github.com/minecraftmaxxing">Nine</a>ㅤㅤ<a href="https://github.com/gambling-addict">Ryker</a>ㅤㅤ<a href="https://github.com/heartfaII">Grian</a>
+<a href="https://github.com/minecraftmaxxing">Nine</a>ㅤㅤ<a href="https://github.com/gambling-addict">Ryker</a>ㅤㅤ<a href="https://github.com/futamono">Mutt</a>
     <br>
-<a href="https://github.com/futamono">Mutt</a>ㅤㅤ<a href="https://github.com/vatrinyasin">Rin</a>ㅤㅤ<a href="https://github.com/FEAST-OR-FAMINE">Lynn</a>
+<a href="https://github.com/vatrinyasin">Rin</a>ㅤㅤ<a href="https://github.com/FEAST-OR-FAMINE">Lynn</a>ㅤㅤ<a href="https://github.com/MichealKAISER-danny">Danny</a>
   <br>
-  <a href="https://github.com/hanpilled">Cozy</a>ㅤㅤ<a href="https://github.com/yubelsrevenge">Jaden</a>ㅤㅤ<a href="https://github.com/MichealKAISER-danny">Danny</a>
+  <a href="https://github.com/hanpilled">Cozy</a>ㅤㅤ<a href="https://github.com/yubelsrevenge">Jaden</a>ㅤㅤ<a href="https://github.com/Aoyagixtoya">Kyel</a>
   <br>
-<a href="https://github.com/Aoyagixtoya">Kyel</a>ㅤㅤ<a href="https://github.com/Kiwi-apocalypse">Kiwi</a>ㅤㅤLuna
+<a href="https://github.com/Kiwi-apocalypse">Kiwi</a>ㅤㅤLuna
 <br>
 + others oomfies
   </details>
