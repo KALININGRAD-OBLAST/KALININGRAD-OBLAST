@@ -13,7 +13,7 @@
  
 </div>ㅤㅤ<p align="center"><img width="7%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled607_20261218202559.png"></p>ㅤㅤㅤㅤ
 <img width="15%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218213306.png">
-  <a href="https://fluffle.cc/archiver"><img width="5%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218213139.png"></a>ㅤ<a href="https://kaliningrad-oblast.atabook.org"><img width="5%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218213104.png"></a>ㅤ<a href="https://pronouns.cc/@ARC"><img width="8%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218213032.png"></a>ㅤ<a href="https://r7.whiteboardfox.com/gallery/@KALININGRAD_OBLAST"><img width="12%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218212941.png"></a>
+  <a href="https://fluffle.cc/archive"><img width="5%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218213139.png"></a>ㅤ<a href="https://kaliningrad-oblast.atabook.org"><img width="5%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218213104.png"></a>ㅤ<a href="https://pronouns.cc/@ARC"><img width="8%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218213032.png"></a>ㅤ<a href="https://r7.whiteboardfox.com/gallery/@KALININGRAD_OBLAST"><img width="12%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled608_20261218212941.png"></a>
 <img align="right" width="7%" src="https://file.garden/alfntvWA1jk8WLOX/Untitled607_20261218203741.png">
 <table align="center">
 <td>
