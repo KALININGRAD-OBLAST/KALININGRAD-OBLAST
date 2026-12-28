@@ -40,9 +40,9 @@
     <br>
 <a href="https://github.com/vatrinyasin">Rin</a>ㅤㅤ<a href="https://github.com/FEAST-OR-FAMINE">Lynn</a>ㅤㅤ<a href="https://github.com/MichealKAISER-danny">Danny</a>
   <br>
-  <a href="https://github.com/hanpilled">Cozy</a>ㅤㅤ<a href="https://github.com/yubelsrevenge">Jaden</a>ㅤㅤ<a href="https://github.com/Aoyagixtoya">Kyel</a>
+  <a href="https://github.com/Kiwi-apocalypse">Kiwi</a>ㅤㅤ<a href="https://github.com/yubelsrevenge">Jaden</a>ㅤㅤ<a href="https://github.com/Aoyagixtoya">Kyel</a>
   <br>
-<a href="https://github.com/Kiwi-apocalypse">Kiwi</a>ㅤㅤLuna
+ㅤㅤLuna
 <br>
 + others oomfies
   </details>
