@@ -19,13 +19,13 @@
 <td>
 <details align="center">
 <summary>$\color{#2CBFB8}{\textsf{ㅤㅤNOM\color{#005bf0}IN\color{#090052}ATI\color{#000000}ONSㅤㅤ}}$</summary>
-<a href="https://github.com/pt-walk-of-fame">pt-walk-of-fame</a>ㅤㅤ<a href="https://github.com/pt-of-awesomeness">pt-of-awesomeness</a>
+<a href="https://github.com/pt-walk-of-fame">pt-walk-of-fame</a>ㅤㅤ<a href="https://github.com/pt-awards">pt-awards</a>
 <br>
      <a href="https://github.com/compliment-town">compliment-town</a>ㅤㅤ<a href="https://github.com/pt-ship-nominations">pt-ship-nominations</a>
      <br>
      <a href="https://github.com/Knox-Event">Knox-Event</a>ㅤㅤ<a href="https://github.com/piddlesjet">piddlesjet</a>
      <br>
-     <a href="https://github.com/THENUMBERONESHIPPER">#1 shipper</a>ㅤㅤ<a href="https://github.com/animal-town">animal-town</a>
+     <a href="https://github.com/animal-town">animal-town</a>
 </details>
   
 <table align="center">
